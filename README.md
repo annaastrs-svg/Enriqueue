@@ -22,14 +22,14 @@ your examples are saved in the board'd flash memory, so you only do it once.
  
 HOW TO RUN IT 
  ---
+we will use arduino IDE, the "weird thing" is that you need to go to files, preferences, URLs and the erm gestor de placas, "board managments" you need to add https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json 
 
- 
- how does it work?
- ---
+then you go to tools, borad, board managments and install Raspberry Pi Pico RP2040/RP2350 (Earle F. Philhower.III). then again, tools, manage librarys and you need to install 
+Adafruit GFC Library with (Adafruit BusIO) Adafruit ILI9341 and XPT2046_Touchscreen (Paul Stoffregen, 1.4 or more recent one)  
+again again tools, board, Taspberry Pi Pico 2 and Tools and the flash size theres an option with FS, like 4MB, you will select (Sketch: 3MB ES:1MB)
 
+ MAKE SURE theres not something wrong, check with a multimeter because, if theres something going on, the computer wont get the raspberry, the uniti raspberry will show as RP2350, and u add the code. 
  
- how to install it 
- ---
 
  
  hardwere used
@@ -48,8 +48,6 @@ The estimated consumption is ~150mA at 5V (~0,75W) with a 2000 mAh Lipo so it sh
 
 To understand it in a basic way its like, the finger touch the tft, then the SPI1 comunicate with the orpheus pico 2, the buzzer beeps when the orpheus pico tell him when to do it by the GP2, i'm thinking to use a USB-C 5V to charge the batterys but this is non stable!!
 
-´´´TFT pin´´´ ´´´ Pico Pin´´´ 
--TFT - PICO 
  
  how it was made
  ---
@@ -62,8 +60,13 @@ i dont know how to explait how it works but is easy, it get your drawings like p
  photos
  ---
 
+
  
  credits
  --
  
- 
+$P Point-Cloud Recognizer: Radu-Daniel Vatavu, Lisa Anthony, Jacob O. Wobbrock (2012)
+
+arduino-pico by Earle F. Philhower, III
+
+Adafruit GFX and ILI9341 libraries, XPT2046_Touchscreen by Paul Stoffregen
