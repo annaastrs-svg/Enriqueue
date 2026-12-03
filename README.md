@@ -1,5 +1,6 @@
 # Enriqueque - Little cientific calculator.
 
+
  a little kinda ipad made with orpheus pi pico and a really cool TFT
 
 
@@ -60,7 +61,12 @@ i dont know how to explait how it works but is easy, it get your drawings like p
  photos
  ---
 
+ 
+<img width="237" height="331" alt="image" src="https://github.com/user-attachments/assets/27b24b4a-3929-4c1b-89a6-58c32ca89d23" />
+Orpheus pi pico 
 
+<img width="1120" height="792" alt="image" src="https://github.com/user-attachments/assets/b5581b57-4efa-4b1a-8161-39495c28e7b4" />
+little blue print
  
  credits
  --
