@@ -58,12 +58,12 @@ i dont know how to explait how it works but is easy, it get your drawings like p
  there is touch calibration, a little analizer work with all the symbols and the answeres have at least 10 digits. 
  the calibration, so the tft tactiles have ejes, i¿it works with orentations, so when you first run the programm, you need to do 3 crosses, and it calibrates de x and y, it calculates that and it scales it, super cool ejjeejjeje, all of this will stay in the flash memory, 
 
-
 # KICAD
  ---
 
- i did a little diferent wiring in the kicad eschematic. 
+ i did a little diferent wiring in the kicad eschematic. (really really different materials)
 
+ 
 # Material:
  MAX1743: its for 
  TFT: its a display thats touch so u can draw on it 
@@ -73,18 +73,19 @@ i dont know how to explait how it works but is easy, it get your drawings like p
  BUZZER HW: beep beep
  Lot of resistors & capacitors: safety 
  Battery_cells: battery that bat a ry 
- 
+
  SCHEMATIC 
 --
+<img width="1197" height="826" alt="image" src="https://github.com/user-attachments/assets/58ab87f2-46da-4c86-b4a9-aa163d18aa8d" />
 
-Editor de placa (no se como se dice en ingles, (board editor))
+PCB
 --
+<img width="1131" height="802" alt="image" src="https://github.com/user-attachments/assets/c34232d0-02c2-43d4-8510-7d38b194b6cd" />
 
  3D
  --
  
  photos
- ---
  
 <img width="237" height="331" alt="image" src="https://github.com/user-attachments/assets/27b24b4a-3929-4c1b-89a6-58c32ca89d23" />
 Orpheus pi pico 
