@@ -60,19 +60,44 @@ i dont know how to explait how it works but is easy, it get your drawings like p
 
 # KICAD
  ---
+<img width="1032" height="257" alt="image" src="https://github.com/user-attachments/assets/ba6b4cec-b440-4b43-a3cd-1c6b2e826337" />
 
  i did a little diferent wiring in the kicad eschematic. (really really different materials)
-
+ the thing thats completely different, its that it have a complete battery module.
  
 # Material:
- MAX1743: its for 
+ MAX1743: its for cheking the voltage of the battery, it talks with the raspberry with i2c.
+ 
  TFT: its a display thats touch so u can draw on it 
+ 
  Raspberri Pi Pico 2: little computer brain
- BQ2407: Fully compliant USB charger
- USB_C: to charge the battery
+ 
+ BQ2407: its the charger, it gets the 5 volts and it charges the battery and the sistem.
+ 
+ USB_C: to charge the battery, here all the energy gets in.
+ 
  BUZZER HW: beep beep
+ 
  Lot of resistors & capacitors: safety 
- Battery_cells: battery that bat a ry 
+ Diodo Schottky passes the energy in just one way, its just for protecrtion.
+ un termistor that says if the battery is cold or hot
+
+ Interruptor SW its the on and off :B 
+ 
+ Battery_cells: battery that bat a ry lolazo
+ 
+Important things: 
+in the MAX, it has this PIN named ILIM, we need to add 3.09k R to stop all the amps passing thwro, ISET needs a 1.78k R, this two will give you aprox 0.5A!
+
+ITERM 3k R decides when to finish the charging time lol
+
+EN1 goes to GND and EN2 goes to VBUS, they both give a maximum of 500mA, CE goes to GND and it lets the charge always active. 
+
+The MAX & BQ where the moust confusing, i didnt knew what to do and some times I had to delate all and start again :C  
+
+TFT ILI tactil. 
+it use SPI, and all works with 3.3V. 
+honestly suoer easy to use.
 
  SCHEMATIC 
 --
@@ -81,10 +106,13 @@ i dont know how to explait how it works but is easy, it get your drawings like p
 PCB
 --
 <img width="1131" height="802" alt="image" src="https://github.com/user-attachments/assets/c34232d0-02c2-43d4-8510-7d38b194b6cd" />
+<img width="845" height="577" alt="image" src="https://github.com/user-attachments/assets/3d3caec9-aba0-4eec-88ac-530cc9a2b8dc" />
 
  3D
  --
- 
+ <img width="1121" height="628" alt="image" src="https://github.com/user-attachments/assets/200622d7-342d-4b4b-8477-38f82888daf5" />
+img width="1173" height="717" alt="image" src="https://github.com/user-attachments/assets/0b0288dd-e0ec-450e-b980-c2aa93dc4d51" />
+
  photos
  
 <img width="237" height="331" alt="image" src="https://github.com/user-attachments/assets/27b24b4a-3929-4c1b-89a6-58c32ca89d23" />
@@ -92,7 +120,22 @@ Orpheus pi pico
 
 <img width="1120" height="792" alt="image" src="https://github.com/user-attachments/assets/b5581b57-4efa-4b1a-8161-39495c28e7b4" />
 little blue print
- 
+ <img width="797" height="467" alt="image" src="https://github.com/user-attachments/assets/69336276-cdbb-46af-ae89-69a9a15f3593" />
+AI MADE! 
+
+Now ill write about my mental breack dance
+--
+The USB sym had like 16 pins and where like TX RTX TDX DRTX and lmao whats that... the data sheet was completly white and i just change the symbol and the footprint 
+
+the MAX17, the pads were just like 0.175mm and i were like playing 10 min trying to understand what to do, at the end, i modifyed the masck and the welding
+in the MAX rules. 
+
+the GND zonas erm the DRC just sayed like "alivios termicos incompletos" "pedazos de cobre aislados" i just fixed that with vias and a solid conecction.
+
+I just lerned what is a Via and how to use it lol . . .
+
+and a lot of little things like the grosor of the things.
+
  credits
  --
  
