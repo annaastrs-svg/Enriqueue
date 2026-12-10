@@ -1,9 +1,12 @@
 # Enriqueque - Little Box cientific calculator.
+ a little kinda ipad made with orpheus pi pico and a really cool TFT
+ 
 
 
  !!DEMOOOO [Cool Very cool video jeje ](https://youtube.com/shorts/CHNWTl0xCcI?si=TtO3K2IejyS8NDRv) 
 
- a little kinda ipad made with orpheus pi pico and a really cool TFT
+
+Please look at the video cus i didnt take fotos of my project
 
 
 
@@ -23,7 +26,7 @@ Supported math: + - / x ^ () squere root (r), pi (p) decimals (tap the screen on
 IT LEARNS YOUR WANDWRITING AHHH im so happy
 your examples are saved in the board'd flash memory, so you only do it once. 
  
-#HOW TO RUN IT 
+HOW TO RUN IT 
  ---
 we will use arduino IDE, the "weird thing" is that you need to go to files, preferences, URLs and the erm gestor de placas, "board managments" you need to add https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json 
 
