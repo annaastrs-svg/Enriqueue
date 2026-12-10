@@ -115,15 +115,10 @@ PCB
  <img width="1121" height="628" alt="image" src="https://github.com/user-attachments/assets/200622d7-342d-4b4b-8477-38f82888daf5" />
 img width="1173" height="717" alt="image" src="https://github.com/user-attachments/assets/0b0288dd-e0ec-450e-b980-c2aa93dc4d51" />
 
- photos
- 
-<img width="237" height="331" alt="image" src="https://github.com/user-attachments/assets/27b24b4a-3929-4c1b-89a6-58c32ca89d23" />
-Orpheus pi pico 
 
-<img width="1120" height="792" alt="image" src="https://github.com/user-attachments/assets/b5581b57-4efa-4b1a-8161-39495c28e7b4" />
-little blue print
- <img width="797" height="467" alt="image" src="https://github.com/user-attachments/assets/69336276-cdbb-46af-ae89-69a9a15f3593" />
-AI MADE! 
+<img width="1173" height="717" alt="Captura de pantalla 2026-12-08 124856" src="https://github.com/user-attachments/assets/fc8b97f6-23ec-44b8-82cf-887145eebc48" />
+
+
 
 Now ill write about my mental breack dance
 --
@@ -137,6 +132,12 @@ the GND zonas erm the DRC just sayed like "alivios termicos incompletos" "pedazo
 I just lerned what is a Via and how to use it lol . . .
 
 and a lot of little things like the grosor of the things.
+
+
+
+Honestly i spend moust of the time doing the PCB, the hardwere is not dificult, the code is just weird.
+
+
 
  credits
  --
