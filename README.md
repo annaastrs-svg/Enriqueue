@@ -1,5 +1,7 @@
-# Enriqueque - Little cientific calculator.
+# Enriqueque - Little Box cientific calculator.
 
+
+ !!DEMOOOO [Cool Very cool video jeje ](https://youtube.com/shorts/CHNWTl0xCcI?si=TtO3K2IejyS8NDRv) 
 
  a little kinda ipad made with orpheus pi pico and a really cool TFT
 
