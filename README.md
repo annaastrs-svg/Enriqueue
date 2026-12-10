@@ -11,7 +11,7 @@ Please look at the video cus i didnt take fotos of my project
 
 
 # what does it do?
- ---
+ 
 Well, i think its like a math board, yoy write numbers with your finger on the tft and it reads it omg
 it solves the math and it beeps when it gives you the answere, this because i want to know how much time it takes to think.
 I wanted it to be a cyber deck but it feels more like a tablet, no keypad, w¿just write "12 + 3 * 4 =" and it gives the answere.
@@ -39,7 +39,7 @@ again again tools, board, Taspberry Pi Pico 2 and Tools and the flash size there
 
  
 # hardwere used
- ---
+ 
 The brain is the Orpheus Pico 2 (RP2350, USB-C, 3.3 V logic)
 2.8" ILI9341 TFT with XPT2046 touch (3.3 V logic ~80-120 mA)
 HW-508 buzzer 
@@ -56,7 +56,7 @@ To understand it in a basic way its like, the finger touch the tft, then the SPI
 
  
 # how it was made
- ---
+ 
 i hate keypad, so using it wasen't a option, so the board has to read handwriting with every little memory, I used the $P pint cloud recognizer (vatvavu, anthony and wobbrock, 2012) 
 i dont know how to explait how it works but is easy, it get your drawings like points, so with the memory it will always work, no matter the order.
 
@@ -64,7 +64,7 @@ i dont know how to explait how it works but is easy, it get your drawings like p
  the calibration, so the tft tactiles have ejes, i¿it works with orentations, so when you first run the programm, you need to do 3 crosses, and it calibrates de x and y, it calculates that and it scales it, super cool ejjeejjeje, all of this will stay in the flash memory, 
 
 # KICAD
- ---
+ 
 <img width="1032" height="257" alt="image" src="https://github.com/user-attachments/assets/ba6b4cec-b440-4b43-a3cd-1c6b2e826337" />
 
  i did a little diferent wiring in the kicad eschematic. (really really different materials)
