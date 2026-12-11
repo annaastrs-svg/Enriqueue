@@ -110,7 +110,6 @@ honestly suoer easy to use.
 
 PCB
 --
-<img width="1131" height="802" alt="image" src="https://github.com/user-attachments/assets/c34232d0-02c2-43d4-8510-7d38b194b6cd" />
 <img width="845" height="577" alt="image" src="https://github.com/user-attachments/assets/3d3caec9-aba0-4eec-88ac-530cc9a2b8dc" />
 
  3D
