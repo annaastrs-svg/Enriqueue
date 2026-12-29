@@ -115,7 +115,6 @@ PCB
  3D
  --
  <img width="1121" height="628" alt="image" src="https://github.com/user-attachments/assets/200622d7-342d-4b4b-8477-38f82888daf5" />
-img width="1173" height="717" alt="image" src="https://github.com/user-attachments/assets/0b0288dd-e0ec-450e-b980-c2aa93dc4d51" />
 
 
 <img width="1173" height="717" alt="Captura de pantalla 2026-12-08 124856" src="https://github.com/user-attachments/assets/fc8b97f6-23ec-44b8-82cf-887145eebc48" />
