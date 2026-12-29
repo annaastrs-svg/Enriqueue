@@ -36,10 +36,30 @@ again again tools, board, Taspberry Pi Pico 2 and Tools and the flash size there
 
  MAKE SURE theres not something wrong, check with a multimeter because, if theres something going on, the computer wont get the raspberry, the uniti raspberry will show as RP2350, and u add the code. 
  
-
+[BOM](https://github.com/annaastrs-svg/Enriqueue/blob/main/BOM.csv)
  
 # hardwere used
- 
+ | components | purpose | quantity | usd | distributor | link |
+| :--- | :--- | ---: | ---: | :--- | :--- |
+| Raspberry Pi Pico 2 | Microcontrolador principal | 1 | 5.00 | DigiKey | [DigiKey](https://www.digikey.com/en/products/detail/raspberry-pi/SC1631/24627141) |
+| TFT ILI9341 Touch | Pantalla tactil a color para dibujar | 1 | 12.00 | Adafruit | [Adafruit](https://www.adafruit.com/product/1770) |
+| MAX17043 | Medidor de voltaje | 1 | 2.50 | SparkFun | [SparkFun](https://www.sparkfun.com/products/10617) |
+| BQ24074 | Cargador de bateria | 1 | 2.80 | TI | [TI](https://www.ti.com/product/BQ24072) |
+| Conector USB-C | Entrada de energia | 1 | 0.60 | DigiKey | [DigiKey](https://www.digikey.com/en/products/filter/usb-dvi-hdmi-connectors/312) |
+| Bateria Lipo 3.7V | Fuente de alimentacion | 1 | 6.00 | Adafruit | [Adafruit](https://www.adafruit.com/category/574) |
+| Buzzer pasivo/activo | feedback de audio | 1 | 0.50 | DigiKey | [DigiKey](https://www.digikey.com/en/products/filter/alarms-buzzers-and-sirens/157) |
+| Diodo Schottky | Proteccion contra polaridad inversa / flujo de corriente en un solo sentido | 1 | 0.20 | DigiKey | [DigiKey](https://www.digikey.com/en/products/filter/schottky-diodes/280) |
+| Termistor NTC 10k | Sensor de temperatura para la bateria | 1 | 0.30 | DigiKey | [DigiKey](https://www.digikey.com/en/products/filter/ntc-thermistors/508) |
+| Interruptor deslizante SPDT | Encendido y apagado general del sistema (Interruptor SW) | 1 | 0.40 | DigiKey | [DigiKey](https://www.digikey.com/en/products/filter/slide-switches/213) |
+| Resistencia 3.09k (1%, 0603/0805) | para resistir | 1 | 0.05 | DigiKey | [DigiKey](https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52) |
+| Resistencia 1.78k (1%, 0603/0805) | para resistir | 1 | 0.05 | DigiKey | [DigiKey](https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52) |
+| Resistencia 3.0k (1%, 0603/0805) | para resistir | 1 | 0.05 | DigiKey | [DigiKey](https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52) |
+| Resistencias varias (kit SMD ) | Pull-ups/pull-downs | 10 | 0.50 | DigiKey | [DigiKey](https://www.digikey.com/en/products/filter/resistor-kits/676) |
+| Capacitores Ceramicos de desacoplo (1µF, 4.7µF, 10µF) | quitar picos de voltaje | 10 | 1.00 | DigiKey | [DigiKey](https://www.digikey.com/en/products/filter/ceramic-capacitors/60) |
+
+a bit more of explicationnnn 
+
+
 The brain is the Orpheus Pico 2 (RP2350, USB-C, 3.3 V logic)
 2.8" ILI9341 TFT with XPT2046 touch (3.3 V logic ~80-120 mA)
 HW-508 buzzer 
@@ -138,6 +158,9 @@ and a lot of little things like the grosor of the things.
 
 Honestly i spend moust of the time doing the PCB, the hardwere is not dificult, the code is just weird.
 
+CAD 
+This are the measurments i did for the CAD
+<img width="752" height="620" alt="image" src="https://github.com/user-attachments/assets/1c5ca93e-46f2-4fd8-be80-45dd5bda67d4" />
 
 
  credits
