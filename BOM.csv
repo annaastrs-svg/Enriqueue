@@ -1,0 +1,16 @@
+components,purpose,quantity,usd,distributor,link
+Raspberry Pi Pico 2 ,Microcontrolador principal,1,5,DigiKey,https://www.digikey.com/en/products/detail/raspberry-pi/SC1631/24627141
+TFT ILI9341 Touch,Pantalla tactil a color para dibujar,1,12,Adafruit ,https://www.adafruit.com/product/1770
+MAX17043 ,Medidor de voltaje,1,2.5,SparkFun,https://www.sparkfun.com/products/10617
+ BQ24074,Cargador de bateria,1,2.8,TI,https://www.ti.com/product/BQ24072
+Conector USB-C ,Entrada de energia,1,0.6,DigiKey ,https://www.digikey.com/en/products/filter/usb-dvi-hdmi-connectors/312
+Bateria Lipo 3.7V ,Fuente de alimentacion,1,6,Adafruit ,https://www.adafruit.com/category/574
+Buzzer pasivo/activo , feedback de audio,1,0.5,DigiKey ,https://www.digikey.com/en/products/filter/alarms-buzzers-and-sirens/157
+Diodo Schottky ,Proteccion contra polaridad inversa / flujo de corriente en un solo sentido,1,0.2,DigiKey ,https://www.digikey.com/en/products/filter/schottky-diodes/280
+Termistor NTC 10k ,Sensor de temperatura para la bateria,1,0.3,DigiKey ,https://www.digikey.com/en/products/filter/ntc-thermistors/508
+Interruptor deslizante SPDT,Encendido y apagado general del sistema (Interruptor SW),1,0.4,DigiKey ,https://www.digikey.com/en/products/filter/slide-switches/213
+"Resistencia 3.09k (1%, 0603/0805)",para resistir ,1,0.05,DigiKey ,https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52
+"Resistencia 1.78k (1%, 0603/0805)",para resistir ,1,0.05,DigiKey ,https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52
+"Resistencia 3.0k (1%, 0603/0805)",para resistir ,1,0.05,DigiKey ,https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52
+Resistencias varias (kit SMD ),Pull-ups/pull-downs,10,0.5,DigiKey ,https://www.digikey.com/en/products/filter/resistor-kits/676
+"Capacitores Ceramicos de desacoplo (1µF, 4.7µF, 10µF)",quitar picos de voltaje,10,1,DigiKey ,https://www.digikey.com/en/products/filter/ceramic-capacitors/60
