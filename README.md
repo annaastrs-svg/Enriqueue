@@ -159,8 +159,19 @@ and a lot of little things like the grosor of the things.
 Honestly i spend moust of the time doing the PCB, the hardwere is not dificult, the code is just weird.
 
 CAD 
+----
+hi honestly im rlly bad at cad and, im still working on it...
+
+if u have trouble with the file let me know.
+CAD [FILE ](https://github.com/annaastrs-svg/Enriqueue/blob/main/EnqriqueCAD.stp)
+
+<img width="1013" height="551" alt="Captura de pantalla 2026-12-29 175621" src="https://github.com/user-attachments/assets/3d73b886-03e9-430f-8f9f-99cad78feb2d" />
+
+
 This are the measurments i did for the CAD
 <img width="752" height="620" alt="image" src="https://github.com/user-attachments/assets/1c5ca93e-46f2-4fd8-be80-45dd5bda67d4" />
+
+I Used Rhino 7 cus i like to cry.
 
 
  credits
