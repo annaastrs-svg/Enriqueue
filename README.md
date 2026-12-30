@@ -28,6 +28,17 @@ your examples are saved in the board'd flash memory, so you only do it once.
  
 HOW TO RUN IT 
  ---
+
+[Firmawere](https://github.com/annaastrs-svg/Enriqueue/blob/main/firmware/Code.ino) 
+
+## Librerías
+- Adafruit GFX
+- Adafruit ILI9341
+- XPT2046_Touchscreen -Paul Stoffregen
+- LittleFS 
+- Placa: Raspberry Pi Pico 2 (core arduino-pico)
+
+
 we will use arduino IDE, the "weird thing" is that you need to go to files, preferences, URLs and the erm gestor de placas, "board managments" you need to add https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json 
 
 then you go to tools, borad, board managments and install Raspberry Pi Pico RP2040/RP2350 (Earle F. Philhower.III). then again, tools, manage librarys and you need to install 
